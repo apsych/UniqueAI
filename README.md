@@ -108,6 +108,10 @@ A curated list of notable Generative AI projects, tools, and services — organi
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Open-source experimental framework for autonomous AI agents. |
 | [LangChain](https://www.langchain.com) | Open-source framework for building applications powered by language models and agents. |
 
+## Agents & Automation
+| Project | Description |
+|---|---|
+| [Foremetrics](https://foremetrics.ai) |Professional-grade stock analysis, financial data, DCF valuations, and earnings insights to help you make smart decisions. |
 ---
 
 ## Contributing
