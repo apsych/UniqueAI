@@ -75,6 +75,7 @@ A curated list of notable Generative AI projects, tools, and services — organi
 | [Jasper](https://www.jasper.ai) | AI writing assistant focused on marketing copy, blog posts, and brand content. |
 | [Copy.ai](https://www.copy.ai) | AI copywriting tool for marketing content and sales workflows. |
 | [Writesonic](https://writesonic.com) | AI content generation platform for articles, ads, and product descriptions. |
+| [Sofia](https://www.sofia-post.com/en) | Drafts social captions from photos sent through WhatsApp and schedules reviewed posts. |
 
 ## Design & Productivity
 
